@@ -31,3 +31,20 @@ def score(truth, pred):
     r = n / K
     return {"ari": ari(truth, pred), "ratio": r, "purity": purity(truth, pred),
             "collapse": r < 0.5}
+
+
+def score_online(truth, pred):
+    """Онлайн-метки (-1 = «не знаю») оцениваются на второй половине потока
+    (после того как система увидела первую): ARI и число понятий — по ответившим,
+    покрытие — доля ответивших. Тихая ошибка видна в purity/ARI, молчание — в покрытии."""
+    truth = np.asarray(truth); pred = np.asarray(pred)
+    h = len(truth) // 2
+    t, p = truth[h:], pred[h:]
+    ans = p >= 0
+    cov = float(ans.mean())
+    if ans.sum() < 2:
+        return {"ari": 0.0, "ratio": 0.0, "purity": 0.0, "collapse": True, "coverage": cov}
+    tt, pp = t[ans], p[ans]
+    r = len(set(pp)) / len(set(tt))      # виды, реально встретившиеся в оцениваемой части
+    return {"ari": ari(tt, pp), "ratio": r, "purity": purity(tt, pp),
+            "collapse": r < 0.5, "coverage": cov}

@@ -1,0 +1,224 @@
+{
+ "phase": "dev",
+ "fingerprint": "394493fda15a6fca18621a583053fcf6991d159ec81698557150459857739c18",
+ "results": {
+  "vivi.concepts:run_stream": {
+   "m080/final": {
+    "ari": 0.9966855806054238,
+    "ratio": 1.01875,
+    "purity": 1.0,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m080/online": {
+    "ari": 0.9957328105886196,
+    "ratio": 1.04375,
+    "purity": 1.0,
+    "collapse_share": 0.0,
+    "coverage": 0.9944999999999998,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m100/final": {
+    "ari": 0.9928851721951707,
+    "ratio": 1.025,
+    "purity": 0.9987499999999999,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m100/online": {
+    "ari": 0.9925949140000517,
+    "ratio": 1.04375,
+    "purity": 0.9987411164252513,
+    "collapse_share": 0.0,
+    "coverage": 0.9940000000000001,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m120/final": {
+    "ari": 0.9749238138992045,
+    "ratio": 1.00625,
+    "purity": 0.9897499999999997,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m120/online": {
+    "ari": 0.9732451107075036,
+    "ratio": 1.01875,
+    "purity": 0.9891903251689683,
+    "collapse_share": 0.0,
+    "coverage": 0.9945,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m150/final": {
+    "ari": 0.9005787592764227,
+    "ratio": 1.0125,
+    "purity": 0.9553750000000003,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m150/online": {
+    "ari": 0.8662529606390631,
+    "ratio": 1.03125,
+    "purity": 0.9419837669607327,
+    "collapse_share": 0.0,
+    "coverage": 0.9952499999999999,
+    "ok_share": 0.9,
+    "accepted": true
+   },
+   "extra2/final": {
+    "ari": 0.992908336699473,
+    "ratio": 1.0125,
+    "purity": 0.9983749999999999,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "extra2/online": {
+    "ari": 0.9896723664778941,
+    "ratio": 1.03125,
+    "purity": 0.9974720287688701,
+    "collapse_share": 0.0,
+    "coverage": 0.9915,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "extra4/final": {
+    "ari": 0.9959930740462163,
+    "ratio": 1.0,
+    "purity": 0.99825,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "extra4/online": {
+    "ari": 0.9934744907500551,
+    "ratio": 1.00625,
+    "purity": 0.9977309898424837,
+    "collapse_share": 0.0,
+    "coverage": 0.9917499999999999,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "repl1/final": {
+    "ari": 0.968487259212762,
+    "ratio": 1.01875,
+    "purity": 0.9882500000000001,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "repl1/online": {
+    "ari": 0.9597105167376535,
+    "ratio": 1.0375,
+    "purity": 0.9814177683526074,
+    "collapse_share": 0.0,
+    "coverage": 0.9935000000000003,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "imba/final": {
+    "ari": 0.9687626901248297,
+    "ratio": 0.9625,
+    "purity": 0.9811363636363637,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 0.75,
+    "accepted": false
+   },
+   "imba/online": {
+    "ari": 0.7819797104314958,
+    "ratio": 0.7910714285714286,
+    "purity": 0.8863252712257387,
+    "collapse_share": 0.0,
+    "coverage": 0.9804545454545455,
+    "ok_share": 0.4,
+    "accepted": false
+   },
+   "k4/final": {
+    "ari": 0.9966498120482976,
+    "ratio": 1.0,
+    "purity": 0.99875,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "k4/online": {
+    "ari": 0.9986666371412982,
+    "ratio": 1.0,
+    "purity": 0.9994897959183673,
+    "collapse_share": 0.0,
+    "coverage": 0.9809999999999999,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "k16/final": {
+    "ari": 0.9871536192862604,
+    "ratio": 1.05,
+    "purity": 0.9980000000000002,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "k16/online": {
+    "ari": 0.9823491108692279,
+    "ratio": 1.071875,
+    "purity": 0.9971158610346814,
+    "collapse_share": 0.0,
+    "coverage": 0.9969999999999999,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "spread/final": {
+    "ari": 0.9847047488058605,
+    "ratio": 1.0125,
+    "purity": 0.9940000000000001,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "spread/online": {
+    "ari": 0.9457069454259626,
+    "ratio": 1.0125,
+    "purity": 0.9768507276422105,
+    "collapse_share": 0.0,
+    "coverage": 0.9952500000000001,
+    "ok_share": 0.95,
+    "accepted": true
+   },
+   "drift/final": {
+    "ari": 0.987848102531156,
+    "ratio": 1.00625,
+    "purity": 0.9955,
+    "collapse_share": 0.0,
+    "coverage": 1.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "drift/online": {
+    "ari": 0.9741536133668204,
+    "ratio": 1.03125,
+    "purity": 0.9916044296645309,
+    "collapse_share": 0.0,
+    "coverage": 0.98475,
+    "ok_share": 1.0,
+    "accepted": true
+   }
+  }
+ }
+}
