@@ -5,6 +5,7 @@ test: открывается один раз; перед прогоном пиш
 """
 from __future__ import annotations
 import argparse, hashlib, json, os, sys, time
+from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from stand.worlds import generate
 from stand.metrics import score
@@ -31,19 +32,23 @@ def load_system(name):
     return getattr(__import__(mod, fromlist=[fn]), fn)
 
 
+def _one(args):
+    sname, seed, p = args
+    X, y = generate(seed, p)
+    try:
+        return score(y, load_system(sname)(X))
+    except Exception as e:
+        return {"ari": 0.0, "ratio": 0.0, "purity": 0.0, "collapse": True, "error": repr(e)}
+
+
 def evaluate(cfg, phase, names):
     spec = cfg[phase]; acc = cfg["accept"]; out = {}
-    for sname in names:
-        fn = load_system(sname); res = {}
+    with ProcessPoolExecutor() as pool:
+      for sname in names:
+        res = {}
         for w, p in spec["worlds"].items():
-            rows = []
-            for i in range(spec["seeds_per_world"]):
-                X, y = generate(spec["seed_base"] + i, p)
-                try:
-                    rows.append(score(y, fn(X)))
-                except Exception as e:
-                    rows.append({"ari": 0.0, "ratio": 0.0, "purity": 0.0,
-                                 "collapse": True, "error": repr(e)})
+            jobs = [(sname, spec["seed_base"] + i, p) for i in range(spec["seeds_per_world"])]
+            rows = list(pool.map(_one, jobs))
             good = [r["ari"] >= acc["min_ari"] and acc["ratio_lo"] <= r["ratio"] <= acc["ratio_hi"]
                     for r in rows]
             res[w] = {"ari": float(np.mean([r["ari"] for r in rows])),

@@ -1,0 +1,202 @@
+{
+ "phase": "dev",
+ "fingerprint": "bd6ea9dd50dcd457b7fc4caa261d98a12a6eb06e31a391eeb55b3c3451a300aa",
+ "results": {
+  "vivi.concepts:run_stream": {
+   "m080": {
+    "ari": 0.9967269938034274,
+    "ratio": 1.01875,
+    "purity": 1.0,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m100": {
+    "ari": 0.9935167769853889,
+    "ratio": 1.01875,
+    "purity": 0.9984999999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m120": {
+    "ari": 0.9747515438260554,
+    "ratio": 1.0125,
+    "purity": 0.9898749999999998,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m150": {
+    "ari": 0.8979155640757783,
+    "ratio": 1.01875,
+    "purity": 0.9550000000000001,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "extra2": {
+    "ari": 0.9962631994289326,
+    "ratio": 1.0,
+    "purity": 0.9983749999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "extra4": {
+    "ari": 0.9913421926796777,
+    "ratio": 1.03125,
+    "purity": 0.9983749999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "repl1": {
+    "ari": 0.9670060796046407,
+    "ratio": 1.0375,
+    "purity": 0.9883750000000001,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "imba": {
+    "ari": 0.970546798568825,
+    "ratio": 1.03125,
+    "purity": 0.988409090909091,
+    "collapse_share": 0.0,
+    "ok_share": 0.9,
+    "accepted": true
+   },
+   "k4": {
+    "ari": 0.9966498120482976,
+    "ratio": 1.0,
+    "purity": 0.99875,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "k16": {
+    "ari": 0.9855872961464968,
+    "ratio": 1.059375,
+    "purity": 0.9978125000000002,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "spread": {
+    "ari": 0.9464547349049237,
+    "ratio": 1.1625,
+    "purity": 0.9895000000000002,
+    "collapse_share": 0.0,
+    "ok_share": 0.75,
+    "accepted": false
+   },
+   "drift": {
+    "ari": 0.9878980113252961,
+    "ratio": 1.00625,
+    "purity": 0.9955,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   }
+  },
+  "vivi.concepts:run_stream_online": {
+   "m080": {
+    "ari": 0.7934771819112787,
+    "ratio": 3.725,
+    "purity": 0.9383750000000001,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "m100": {
+    "ari": 0.7819093355892603,
+    "ratio": 3.8625,
+    "purity": 0.9362500000000002,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "m120": {
+    "ari": 0.7408816744805027,
+    "ratio": 3.675,
+    "purity": 0.914,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "m150": {
+    "ari": 0.5748976928459516,
+    "ratio": 3.4,
+    "purity": 0.82775,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "extra2": {
+    "ari": 0.7133668591319857,
+    "ratio": 4.31875,
+    "purity": 0.907,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "extra4": {
+    "ari": 0.6046162113444076,
+    "ratio": 3.96875,
+    "purity": 0.8532500000000001,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "repl1": {
+    "ari": 0.7434341663744444,
+    "ratio": 3.45625,
+    "purity": 0.91075,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "imba": {
+    "ari": 0.7483463457079338,
+    "ratio": 3.5125,
+    "purity": 0.929090909090909,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "k4": {
+    "ari": 0.7657723721112257,
+    "ratio": 5.25,
+    "purity": 0.95275,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "k16": {
+    "ari": 0.7107519385666268,
+    "ratio": 2.784375,
+    "purity": 0.8945624999999999,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "spread": {
+    "ari": 0.7269747224574579,
+    "ratio": 5.50625,
+    "purity": 0.9247500000000001,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "drift": {
+    "ari": 0.7704723509153865,
+    "ratio": 4.1625,
+    "purity": 0.9326250000000001,
+    "collapse_share": 0.0,
+    "ok_share": 0.0,
+    "accepted": false
+   }
+  }
+ }
+}
