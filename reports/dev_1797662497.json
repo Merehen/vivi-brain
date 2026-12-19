@@ -1,0 +1,300 @@
+{
+ "phase": "dev",
+ "fingerprint": "d3d8f344dfb86592381e3955952686cf65408d7a98067dcd7dfce9b25d6c63bd",
+ "results": {
+  "gmm_bic": {
+   "m080": {
+    "ari": 0.9968284870408256,
+    "ratio": 1.0125,
+    "purity": 1.0,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m100": {
+    "ari": 0.990963204706194,
+    "ratio": 1.01875,
+    "purity": 0.9982499999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m120": {
+    "ari": 0.9746790096554083,
+    "ratio": 1.00625,
+    "purity": 0.9894999999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m150": {
+    "ari": 0.871263221047623,
+    "ratio": 0.98125,
+    "purity": 0.9327499999999999,
+    "collapse_share": 0.0,
+    "ok_share": 0.85,
+    "accepted": false
+   },
+   "extra2": {
+    "ari": 0.9893386088991234,
+    "ratio": 1.03125,
+    "purity": 0.9982499999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "extra4": {
+    "ari": 0.9921542545133496,
+    "ratio": 1.01875,
+    "purity": 0.9987499999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "repl1": {
+    "ari": 0.933633339059704,
+    "ratio": 0.99375,
+    "purity": 0.95625,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "imba": {
+    "ari": 0.9749469429008363,
+    "ratio": 0.78125,
+    "purity": 0.9538636363636362,
+    "collapse_share": 0.0,
+    "ok_share": 0.3,
+    "accepted": false
+   },
+   "k4": {
+    "ari": 0.9966498120482976,
+    "ratio": 1.0,
+    "purity": 0.99875,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "k16": {
+    "ari": 0.9830964801702002,
+    "ratio": 1.046875,
+    "purity": 0.9972500000000002,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "spread": {
+    "ari": 0.9763051723026427,
+    "ratio": 1.00625,
+    "purity": 0.987125,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "drift": {
+    "ari": 0.976613963710258,
+    "ratio": 1.0375,
+    "purity": 0.9942499999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   }
+  },
+  "kmeans_sil": {
+   "m080": {
+    "ari": 1.0,
+    "ratio": 1.0,
+    "purity": 1.0,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m100": {
+    "ari": 0.9976998193156288,
+    "ratio": 1.0,
+    "purity": 0.999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m120": {
+    "ari": 0.9780246962011885,
+    "ratio": 1.0,
+    "purity": 0.990375,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "m150": {
+    "ari": 0.9021462633597347,
+    "ratio": 1.0,
+    "purity": 0.9560000000000001,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "extra2": {
+    "ari": 0.9951068335216361,
+    "ratio": 1.00625,
+    "purity": 0.99825,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "extra4": {
+    "ari": 0.9962780365369561,
+    "ratio": 1.0,
+    "purity": 0.998375,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "repl1": {
+    "ari": 0.9182349356423364,
+    "ratio": 0.9375,
+    "purity": 0.931,
+    "collapse_share": 0.0,
+    "ok_share": 0.95,
+    "accepted": true
+   },
+   "imba": {
+    "ari": 0.9647475359574308,
+    "ratio": 0.7625,
+    "purity": 0.9547727272727273,
+    "collapse_share": 0.0,
+    "ok_share": 0.35,
+    "accepted": false
+   },
+   "k4": {
+    "ari": 0.9973198680512525,
+    "ratio": 1.0,
+    "purity": 0.999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "k16": {
+    "ari": 0.9913002855082873,
+    "ratio": 1.0,
+    "purity": 0.9947500000000001,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "spread": {
+    "ari": 0.9684155161854873,
+    "ratio": 1.025,
+    "purity": 0.9875000000000002,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   },
+   "drift": {
+    "ari": 0.9836479207829004,
+    "ratio": 0.99375,
+    "purity": 0.9894999999999999,
+    "collapse_share": 0.0,
+    "ok_share": 1.0,
+    "accepted": true
+   }
+  },
+  "single": {
+   "m080": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "m100": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "m120": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "m150": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "extra2": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "extra4": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "repl1": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "imba": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.2272727272727273,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "k4": {
+    "ari": 0.0,
+    "ratio": 0.25,
+    "purity": 0.25,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "k16": {
+    "ari": 0.0,
+    "ratio": 0.0625,
+    "purity": 0.0625,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "spread": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   },
+   "drift": {
+    "ari": 0.0,
+    "ratio": 0.125,
+    "purity": 0.125,
+    "collapse_share": 1.0,
+    "ok_share": 0.0,
+    "accepted": false
+   }
+  }
+ }
+}
